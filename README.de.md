@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Einstellungen des Mouse Jigglers in der Omarchy-Leiste](docs/overview.png)
+
 Ein Plugin für die Omarchy-Statusleiste. Nach einer einstellbaren Zeit ohne Maus- und Tastatureingabe fährt der Zeiger ein Quadrat ab. Eine Runde dauert etwa vier Sekunden und endet am Ausgangspunkt. Die Standardwerte sind eine Minute und 200 × 200 px.
 
 ## Bedienung

@@ -2,6 +2,8 @@
 
 [Deutsch](README.de.md)
 
+![Mouse Jiggler settings in the Omarchy bar](docs/overview.png)
+
 Mouse Jiggler adds a mouse icon to the Omarchy bar. After a configurable period without mouse or keyboard input, it moves the pointer around a square. A complete round takes about four seconds and returns the pointer to its starting position.
 
 ## Install
