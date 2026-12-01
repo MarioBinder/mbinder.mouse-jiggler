@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mbinder.mouse-jiggler",
+  "name": "Mouse Jiggler",
+  "version": "1.0.4",
+  "description": "Bewegt die Maus nach einer einstellbaren Zeit ohne Eingabe im Quadrat.",
+  "kinds": ["service", "bar-widget"],
+  "keepLoaded": false,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Mouse Jiggler",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {"minutes": 1, "size": 200}
+  }
+}
